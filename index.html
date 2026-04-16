@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fake News Detection</title>
+</head>
+<body>
+
+<h2>Fake News Detection using AI</h2>
+
+<form action="/predict" method="post">
+    <textarea name="news" rows="5" cols="50" placeholder="Enter news here"></textarea><br><br>
+    <button type="submit">Check</button>
+</form>
+
+<h3>{{ prediction_text }}</h3>
+
+</body>
+</html>
